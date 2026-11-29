@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://clevinwilson.github.io/ClevinMWilson/sitemap.xml

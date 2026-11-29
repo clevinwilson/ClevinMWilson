@@ -1,0 +1,171 @@
+// Five pieces of work worth reading about, newest first.
+export const featured = [
+  {
+    id: 'rag',
+    title: 'Educational RAG Assistant',
+    org: 'Roombr × Intel',
+    year: '2025',
+    kind: 'Retrieval-Augmented Generation',
+    blurb:
+      'A production-grade, on-device RAG system built with the Intel engineering team using OpenVINO. It answers from NCERT and syllabus textbooks completely offline, in text and images, at 90–95% retrieval accuracy.',
+    points: [
+      'End-to-end ingestion with Unstructured, PyMuPDF OCR and semantic chunking.',
+      'Hybrid search combining dense vectors and BM25 through Reciprocal Rank Fusion, over Qdrant.',
+      'Multi-query retrieval and a BGE reranker for precision.',
+      'Embeddings from BGE-M3 and OpenAI text-embedding-3-large.',
+      'Conversational layer in LangChain with contextual query rewriting.',
+      'A dedicated image pipeline for diagrams and mathematical content.',
+    ],
+    stack: ['Python', 'LangChain', 'Qdrant', 'OpenVINO', 'BGE-M3', 'BM25', 'Tesseract OCR', 'PyMuPDF'],
+    metric: { value: '90–95%', label: 'retrieval accuracy' },
+    image: 'learnwise',
+    href: null,
+  },
+  {
+    id: 'kairo',
+    title: 'Kairo',
+    org: 'Congidx',
+    year: '2026',
+    kind: 'Multi-tenant SaaS',
+    blurb:
+      'A clinic booking and queue management platform for clinic teams and patients, covering doctor schedules, appointments, live queues and digital prescriptions.',
+    points: [
+      'Modular, validated REST APIs on Express 5 and TypeScript, with centralised error handling, Pino logging, Sentry and Zod.',
+      'PostgreSQL domain models in Prisma across 35+ migrations, with query indexes, tenant isolation, permission-based RBAC and JWT/OTP auth.',
+      'Doctor scheduling, patient and staff-assisted bookings, cancellations, real-time session queues and QR check-in.',
+      'Digital prescriptions and health records with secure S3 uploads.',
+      'React 19 frontend with Redux Toolkit, TanStack Query, Tailwind, i18n and Google Maps.',
+      'Redis rate limiting, Helmet, CORS, Docker Compose, and Jest plus React Testing Library throughout.',
+    ],
+    stack: ['React 19', 'TypeScript', 'Express 5', 'PostgreSQL', 'Prisma', 'Redis', 'AWS S3', 'Docker'],
+    metric: { value: '35+', label: 'migrations' },
+    image: 'fliqcart',
+    href: null,
+  },
+  {
+    id: 'autofill',
+    title: 'AI Form Autofill',
+    org: 'Congidx',
+    year: '2026',
+    kind: 'Document intelligence',
+    blurb:
+      'A document extraction system paired with a Chrome extension that reads source documents and fills complex web forms on the user’s behalf.',
+    points: [
+      'Extraction pipeline that turns unstructured documents into typed, validated fields.',
+      'Chrome extension that maps extracted values onto live form controls across varied page structures.',
+      'Prompt and context management tuned to keep token consumption down.',
+    ],
+    stack: ['Python', 'FastAPI', 'Chrome Extensions', 'OpenAI APIs', 'PostgreSQL'],
+    metric: null,
+    image: 'moviefliq',
+    href: null,
+  },
+  {
+    id: 'realestate',
+    title: 'AI Real Estate Platform',
+    org: 'Congidx',
+    year: '2026',
+    kind: 'Applied AI',
+    blurb:
+      'A real estate platform with AI-powered land document extraction that turns deeds and survey records into automated visual diagrams.',
+    points: [
+      'Land document extraction over scanned and native PDFs.',
+      'Automated diagram generation driven through the Miro API.',
+      'Serverless processing on AWS Lambda behind API Gateway.',
+    ],
+    stack: ['React.js', 'Node.js', 'Python', 'Miro API', 'AWS Lambda', 'S3'],
+    metric: null,
+    image: 'achivia',
+    href: null,
+  },
+  {
+    id: 'roombr',
+    title: 'Roombr Educational Platform',
+    org: 'Roombr',
+    year: '2023—2025',
+    kind: 'Desktop + web',
+    blurb:
+      'A teaching platform with a browser-based lecture video editor, built as a cross-platform desktop application.',
+    points: [
+      'Reusable Angular components across Admin, Teacher and User modules.',
+      'Browser-based lecture video editor on Electron.js and FFmpeg.',
+      '20+ REST APIs on Node.js and Express.js.',
+      'A React.js document management system.',
+      'Multipart video syncing to cloud storage, adapting upload strategy to network conditions.',
+    ],
+    stack: ['Angular', 'Electron.js', 'Node.js', 'FFmpeg', 'Canvas', 'Next.js'],
+    metric: { value: '20+', label: 'REST APIs' },
+    image: 'netflix',
+    href: null,
+  },
+];
+
+// Earlier work, kept as a browsable archive.
+export const archive = [
+  {
+    id: 'learnwise', title: 'LearnWise', year: '2023',
+    href: 'https://learnwise.tech/', image: 'learnwise',
+    stack: ['React.js', 'Socket.io', 'Redux', 'Node.js', 'Handlebars', 'MongoDB'],
+    blurb: 'An online learning platform blending course material with a community space, built for learners of any background.',
+  },
+  {
+    id: 'fliqcart', title: 'Fliqcart', year: '2023',
+    href: 'https://www.fliqcart.me/', image: 'fliqcart',
+    stack: ['Node.js', 'Handlebars', 'JavaScript', 'MongoDB'],
+    blurb: 'A full e-commerce platform with a wide catalogue, built around a fast and uncluttered shopping flow.',
+  },
+  {
+    id: 'moviefliq', title: 'MovieFliq', year: '2023',
+    href: 'https://www.movies.fliqcart.me/', image: 'moviefliq',
+    stack: ['Node.js', 'Handlebars', 'JavaScript', 'MongoDB'],
+    blurb: 'An online movie ticket reservation system for theatres near the viewer.',
+  },
+  {
+    id: 'achivia', title: 'ACHIVIA', year: '2023',
+    href: 'https://aetofficial.in/', image: 'achivia',
+    stack: ['Node.js', 'Handlebars', 'JavaScript', 'MongoDB'],
+    blurb: 'A freelance build for an education consultancy.',
+  },
+  {
+    id: 'ghf', title: 'GHF Groups', year: '2023',
+    href: 'https://www.ghfgroups.in/', image: 'ghf',
+    stack: ['Node.js', 'Handlebars', 'JavaScript', 'MongoDB'],
+    blurb: 'A freelance build for an education consultancy group.',
+  },
+  {
+    id: 'dreamhaulage', title: 'Dream Haulage', year: '2022',
+    href: 'https://github.com/clevinwilson/vehicle-rentalsystem', image: 'dreamhaulage',
+    stack: ['Node.js', 'Handlebars', 'JavaScript', 'MongoDB'],
+    blurb: 'A vehicle rental and booking system covering day-to-day booking office operations.',
+  },
+  {
+    id: 'applestore-node', title: 'Apple Store', year: '2022',
+    href: 'https://github.com/clevinwilson/appleStore-nodejs', image: 'applestore-node',
+    stack: ['Node.js', 'Handlebars', 'JavaScript', 'MongoDB'],
+    blurb: 'A retail storefront modelled on the Apple Store, covering Mac, iPhone and Watch lines.',
+  },
+  {
+    id: 'applestore-react', title: 'Apple Store, React', year: '2022',
+    href: 'https://applestore-80c22.firebaseapp.com/', image: 'applestore-react',
+    stack: ['React.js', 'Firebase', 'CSS'],
+    blurb: 'The same storefront rebuilt as a React single-page app on Firebase.',
+  },
+  {
+    id: 'olx', title: 'OLX Clone', year: '2022',
+    href: 'https://github.com/clevinwilson/React_olx_clone', image: 'olx',
+    stack: ['React.js', 'Firebase', 'CSS'],
+    blurb: 'A classifieds marketplace clone with listings, search and auth.',
+  },
+  {
+    id: 'disney', title: 'Disney+ Clone', year: '2022',
+    href: 'https://disney-clone-8ad79.firebaseapp.com/', image: 'disney',
+    stack: ['React.js', 'Firebase', 'CSS'],
+    blurb: 'A streaming interface clone with rows, detail views and a hero carousel.',
+  },
+  {
+    id: 'netflix', title: 'Netflix Clone', year: '2022',
+    href: 'https://github.com/clevinwilson/netflix-react', image: 'netflix',
+    stack: ['React.js', 'CSS'],
+    blurb: 'A Netflix-style browse interface driven by a live film API.',
+  },
+];

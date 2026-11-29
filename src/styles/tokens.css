@@ -1,0 +1,64 @@
+/* ---------------------------------------------------------------------------
+   Theme tokens. Carried over from the 2022 site so the brand stays the same;
+   the light block is gone because the site is dark only now.
+   --------------------------------------------------------------------------- */
+:root {
+  /* brand */
+  --primary-color: #8e43e7;
+  --accent-hover: #7a21e3;
+  --accent-active: #731cdb;
+  /* #8e43e7 is only 3.81:1 on the page background, which fails AA for body
+     copy. This lighter violet is 7.19:1 and carries any small accent text. */
+  --accent-text: #b388f5;
+  --secondary-color: #273c66;
+  --deep: #4c1194;
+  --grad-wordmark: linear-gradient(12deg, #8e43e7, #5e82ee);
+
+  /* surfaces */
+  --bg-color: #0b0d0e;
+  --bg-light: #131617;
+  --surface: #191c1d;
+  --border-color: #333;
+  --border-light: #444;
+
+  /* text */
+  --font-color: #afafaf;
+  --heading-color: #ddd;
+  --muted: #7d7d7d;
+
+  /* shape */
+  --border-radius: 50px;
+  --radius-sharp: 4px;
+  --radius-card: 14px;
+
+  /* type */
+  --sans: 'Jost', 'Jost-fallback', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace;
+  --display: 'DynaPuff', var(--sans);
+
+  --step--1: clamp(0.78rem, 0.74rem + 0.18vw, 0.88rem);
+  --step-0:  clamp(1rem, 0.95rem + 0.25vw, 1.15rem);
+  --step-1:  clamp(1.3rem, 1.2rem + 0.5vw, 1.6rem);
+  --step-2:  clamp(1.7rem, 1.5rem + 1vw, 2.4rem);
+  --step-3:  clamp(2.2rem, 1.8rem + 2vw, 3.6rem);
+  --step-4:  clamp(2.8rem, 2rem + 4vw, 6rem);
+
+  /* rhythm */
+  --gutter: clamp(1.25rem, 4vw, 4.5rem);
+  --section-y: clamp(5rem, 12vh, 11rem);
+  --maxw: 1600px;
+
+  /* the chat widget launcher parks bottom-right; keep that corner clear */
+  --widget-safe: 96px;
+}
+
+/* Metric-matched fallback so the giant wordmark does not jump when Jost
+   swaps in. Tuned by overlaying Jost and Helvetica at 200px. */
+@font-face {
+  font-family: 'Jost-fallback';
+  src: local('Helvetica Neue'), local('Helvetica'), local('Arial');
+  size-adjust: 107%;
+  ascent-override: 96%;
+  descent-override: 24%;
+  line-gap-override: 0%;
+}

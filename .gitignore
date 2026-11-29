@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.cache/
+.DS_Store
+*.local
+
+# The raw camera original: 2.5 MB and it carries EXIF, including location.
+# Everything derived from it is committed under public/img/hero/.
+# To regenerate, put the original back here and run:
+#   swift scripts/cutout.swift clevin-new.jpg .cache/clevin-hero.png 2.5 g
+#   npm run images
+clevin-new.jpg
