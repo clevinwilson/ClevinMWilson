@@ -1,5 +1,6 @@
+import { useRef } from 'react';
 import { useFrame, useThree } from '@react-three/fiber';
-import { easing } from 'maath';
+import { damp3 } from './damp.js';
 import { getActs } from '../lib/useScrollProgress.js';
 
 /**
@@ -13,6 +14,8 @@ import { getActs } from '../lib/useScrollProgress.js';
  */
 export default function Rig({ pointer }) {
   const { camera } = useThree();
+  // Carried velocity, one slot per axis, for the smooth-damp.
+  const vel = useRef(new Float32Array(3));
 
   useFrame((_, dt) => {
     const { hero, tools, devices } = getActs();
@@ -37,7 +40,7 @@ export default function Rig({ pointer }) {
     const px = x + pointer.current.x * 0.4;
     const py = y + pointer.current.y * -0.26;
 
-    easing.damp3(camera.position, [px, py, z], 0.3, d);
+    damp3(camera.position, [px, py, z], 0.3, d, vel.current);
     camera.lookAt(0, 0, 0);
   });
 
